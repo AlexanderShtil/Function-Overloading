@@ -2,12 +2,12 @@
 #include <windows.h>
 #include <string>
 void square(int side) {
-    side* side;
-    std::cout << "Первая функция: " << side << std::endl;
+   int result = side* side;
+    std::cout << "Первая функция: " << result << std::endl;
 }
 void square(int width, int height) {
-    width* height;
-    std::cout << "Вторая функция: " << width << height << std::endl;
+   int result = width* height;
+    std::cout << "Вторая функция: " << result << std::endl;
 }
 int main() {
     SetConsoleCP(1251);
